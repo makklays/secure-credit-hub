@@ -106,6 +106,15 @@ All microservices are packaged and deployed as Docker containers, ensuring:
 - Docker Compose — local orchestration of multiple services
 - (Optional) Kubernetes — container orchestration and scalability
 
+### Transaction Isolation Anomalies
+
+Dirty Write         -> solved by Read Uncommitted
+Dirty Read          -> solved by Read Committed 
+Non-Repeatable Read -> solved by Repeatable Read
+Phantom Read        -> solved by Serializable
+Lost Update         -> solved by Repeatable Read or Serializable
+Write Skew          -> solved by Serializable 
+
 ### Data & Persistence
 
 - PostgreSQL — relational database for persistent storage
