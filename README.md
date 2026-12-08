@@ -115,6 +115,18 @@ Phantom Read        -> solved by Serializable
 Lost Update         -> solved by Repeatable Read or Serializable
 Write Skew          -> solved by Serializable 
 ```
+
+### PostgreSQL Transaction Isolation Anomalies
+```
+Dirty Write                   → prevented at all levels
+Dirty Read                    → prevented at all levels
+Non-Repeatable Read           → prevented starting at Repeatable Read
+Phantom Read                  → prevented starting at Repeatable Read
+Lost Update                   → prevented starting at Repeatable Read
+Write Skew                    → prevented only at Serializable
+Read-Only Transaction Anomaly → prevented only at Serializable
+```
+
 ### Data & Persistence
 
 - PostgreSQL — relational database for persistent storage
