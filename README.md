@@ -108,12 +108,12 @@ All microservices are packaged and deployed as Docker containers, ensuring:
 
 ### Transaction Isolation Anomalies
 ```
-Dirty Write         -> solved by Read Uncommitted
-Dirty Read          -> solved by Read Committed 
-Non-Repeatable Read -> solved by Repeatable Read
-Phantom Read        -> solved by Serializable
-Lost Update         -> solved by Repeatable Read or Serializable
-Write Skew          -> solved by Serializable 
+Dirty Write                   → solved by Read Uncommitted
+Dirty Read                    → solved by Read Committed 
+Non-Repeatable Read           → solved by Repeatable Read
+Phantom Read                  → solved by Serializable
+Lost Update                   → solved by Repeatable Read or Serializable
+Write Skew                    → solved by Serializable 
 ```
 
 ### PostgreSQL Transaction Isolation Anomalies
