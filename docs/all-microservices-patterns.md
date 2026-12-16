@@ -21,5 +21,6 @@
 
 ## Infrastructure - Инфраструктура 
 - Service Discovery - Обнаружение сервисов 
-- Externalized Configuration - Внешняя конфигурация 
+- Externalized Configuration - Внешняя конфигурация
+- Distributed Tracing - Распределенная трассировка (X-Correlation-ID)
 
