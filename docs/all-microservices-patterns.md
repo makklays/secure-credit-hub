@@ -1,4 +1,4 @@
-# The 15 main microservices patterns - Основные 15 паттернов микросервисов 
+# The 17 main microservices patterns - Основные 17 паттернов микросервисов 
 
 ## Composition and Aggregation - Компоновка и агрегация
 - API Gateway - API-шлюз
@@ -23,4 +23,5 @@
 - Service Discovery - Обнаружение сервисов 
 - Externalized Configuration - Внешняя конфигурация
 - Distributed Tracing - Распределенная трассировка (X-Correlation-ID)
-
+- Sidecar - Боковой контейнер
+ 
