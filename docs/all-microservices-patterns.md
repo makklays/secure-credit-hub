@@ -1,16 +1,16 @@
 # The 15 main microservices patterns - Основные 15 паттернов микросервисов 
 
-## Компоновка и агрегация
+## Composition and Aggregation - Компоновка и агрегация
 - API Gateway - API-шлюз
 - Aggregator - Агрегатор
 - BFF (Backend for Frontend) - бекенд для фронтенда 
 
-## Отказоустойчивость 
+## Resilience - Отказоустойчивость 
 - Circuit Breaker - Предохранитель
 - Retry - Повторный запрос
 - Bulkhead - Изоляция отсеков (ресурсов) 
 
-## Управление данными
+## Data management - Управление данными
 - Database per Service - База данных на сервис
 - Saga - Сага (хореография и оркестрация)
 - CQRS - Разделение команд и запросов (чтение и записи)
@@ -19,7 +19,7 @@
 - Idempotency - Идемпотентность
 - Event Sourcing - Хранение состояния через последовательность событий
 
-## Инфраструктура 
+## Infrastructure - Инфраструктура 
 - Service Discovery - Обнаружение сервисов 
 - Externalized Configuration - Внешняя конфигурация 
 
